@@ -212,7 +212,7 @@ export default function LoginPage() {
         {/* 로고 */}
         <div className="text-center mb-8">
           <Image src="/logo.png" alt="플레이스 진" width={320} height={100} className="h-20 sm:h-28 w-auto object-contain mx-auto mb-2" priority />
-          <p className="text-slate-400 text-sm mt-1">스마트 메디컬 랭킹 대시보드</p>
+          <p className="text-slate-400 text-sm mt-1">랭킹 대시보드</p>
         </div>
 
         {/* 폼 카드 */}

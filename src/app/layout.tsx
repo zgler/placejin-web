@@ -14,7 +14,7 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: {
-    default: "플레이스 진 | 스마트 메디컬 랭킹 대시보드",
+    default: "플레이스 진",
     template: "%s | 플레이스 진",
   },
   description: "한의원/병의원을 위한 네이버 플레이스 랭킹 분석 솔루션. 블로그 리뷰, 가속도, 트래픽 데이터로 경쟁사 대비 순위를 관리하세요.",
